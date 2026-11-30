@@ -1,0 +1,139 @@
+{
+ "preregistration_sha256": "90fd89faf2d05baaf9301c926fc55699ece99948bc7ecdc9aa41dd302746e783",
+ "data_file": "train-00000-of-00012.parquet",
+ "data_sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+ "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct@989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+ "windows": 215,
+ "prefix": 1136,
+ "window_tokens": {
+  "min": 6242,
+  "median": 7735,
+  "max": 8190
+ },
+ "prefix_share_of_window": [
+  0.1482,
+  0.1471,
+  0.1493
+ ],
+ "repeated_share_of_private": [
+  0.2302,
+  0.2114,
+  0.2491
+ ],
+ "repeated_share_mean_per_window": 0.2271,
+ "composition_of_private": {
+  "template": [
+   0.0191,
+   0.0176,
+   0.0207
+  ],
+  "issue": [
+   0.052,
+   0.0433,
+   0.0619
+  ],
+  "task_instructions": [
+   0.0983,
+   0.0975,
+   0.0993
+  ],
+  "reasoning": [
+   0.1182,
+   0.1102,
+   0.1264
+  ],
+  "action": [
+   0.0576,
+   0.0514,
+   0.0642
+  ],
+  "obs_file": [
+   0.4414,
+   0.4156,
+   0.4678
+  ],
+  "obs_search": [
+   0.0349,
+   0.027,
+   0.0438
+  ],
+  "obs_edit_error": [
+   0.0651,
+   0.0498,
+   0.0817
+  ],
+  "obs_exec": [
+   0.0669,
+   0.0532,
+   0.0822
+  ],
+  "obs_status": [
+   0.0465,
+   0.0431,
+   0.0503
+  ]
+ },
+ "repeated_share_by_type": {
+  "template": [
+   0.5655,
+   0.5626,
+   0.5683
+  ],
+  "issue": [
+   0.0961,
+   0.0499,
+   0.1489
+  ],
+  "task_instructions": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "reasoning": [
+   0.0709,
+   0.0412,
+   0.1058
+  ],
+  "action": [
+   0.4193,
+   0.3674,
+   0.4666
+  ],
+  "obs_file": [
+   0.1909,
+   0.1667,
+   0.2164
+  ],
+  "obs_search": [
+   0.0677,
+   0.0243,
+   0.1174
+  ],
+  "obs_edit_error": [
+   0.6165,
+   0.5554,
+   0.6683
+  ],
+  "obs_exec": [
+   0.2476,
+   0.1922,
+   0.3025
+  ],
+  "obs_status": [
+   0.8286,
+   0.8154,
+   0.8413
+  ]
+ },
+ "full_trajectory_tokens": {
+  "median": 23317,
+  "p90": 31153,
+  "max": 37177,
+  "share_over_16k": 0.6186
+ },
+ "prefix_share_at": {
+  "8192": 0.1387,
+  "16384": 0.0693,
+  "32768": 0.0347
+ }
+}

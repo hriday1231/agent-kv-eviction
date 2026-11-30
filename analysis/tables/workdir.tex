@@ -1,0 +1,23 @@
+\begin{table}[t]
+\caption{StreamingLLM, share of questions answered correctly as published and with the shared prefix kept, for the working-directory question and for every other own-fact question together.}
+\label{tab:workdir}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Working directory} & \multicolumn{2}{c}{Other own facts} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Model & $b$ & published & exempt & published & exempt \\
+\midrule
+Qwen2.5-1.5B & 1,024 & 11.2 & 24.4 & 28.3 & 27.8 \\
+ & 2,048 & 25.4 & 50.3 & 44.8 & 43.5 \\
+Qwen2.5-7B & 1,024 & 76.6 & 34.1 & 27.9 & 25.8 \\
+ & 2,048 & 93.5 & 65.4 & 41.8 & 38.9 \\
+Qwen2.5-14B & 1,024 & 87.4 & 44.2 & 25.2 & 28.1 \\
+ & 2,048 & 96.7 & 73.0 & 36.5 & 39.3 \\
+Llama-3.1-8B & 1,024 & 86.2 & 84.2 & 26.1 & 25.3 \\
+ & 2,048 & 96.1 & 96.1 & 36.3 & 35.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

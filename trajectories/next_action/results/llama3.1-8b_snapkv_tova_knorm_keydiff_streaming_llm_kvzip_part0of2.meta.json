@@ -1,0 +1,37 @@
+{
+  "preregistration_sha256": "b0dea2c6269d8c62ef09c80455ac7d90cfe6d42d1275784c4a532ef50ec3f3c3",
+  "pilot": false,
+  "smoke": false,
+  "data_file": "train-00000-of-00012.parquet",
+  "data_sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.10.0+cu128",
+  "transformers": "4.57.6",
+  "kvpress": "0.5.5",
+  "policies": [
+    "snapkv",
+    "tova",
+    "knorm",
+    "keydiff",
+    "streaming_llm",
+    "kvzip"
+  ],
+  "budgets": [
+    1024,
+    2048
+  ],
+  "variants": [
+    "published",
+    "published_plus_prefix",
+    "exempt"
+  ],
+  "window": 8192,
+  "min_window": 6144,
+  "prefix_exact": 1167,
+  "prefix": 1152,
+  "max_new": 384,
+  "part": "0/2",
+  "windows": 102
+}

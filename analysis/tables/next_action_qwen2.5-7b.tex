@@ -1,0 +1,24 @@
+\begin{table}[t]
+\caption{Next action of Qwen2.5-7B after eviction, as published and with the shared prefix kept, at equal memory per session. Each cell gives the share of windows in which the reply is a call SWE-agent can run, and in parentheses the share in which the command equals the full-cache command. With the full cache, 74.0\% of replies are valid calls.}
+\label{tab:next-action-qwen25-7b}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{$b = 1{,}024$} & \multicolumn{2}{c}{$b = 2{,}048$} \\
+Policy & published & exempt & published & exempt \\
+\midrule
+SnapKV & 29.2 (13.9) & 43.1 (14.9) & 49.2 (19.0) & 62.1 (20.5) \\
+H2O & 8.4 (7.9) & 28.4 (13.2) & 33.2 (20.0) & 48.9 (23.7) \\
+TOVA & 47.7 (9.7) & 61.0 (10.3) & 60.0 (15.9) & 67.2 (19.5) \\
+Knorm & 2.1 (0.0) & 19.5 (1.0) & 5.1 (0.5) & 27.7 (1.5) \\
+KeyDiff & 24.6 (2.6) & 64.6 (3.1) & 35.9 (3.1) & 64.6 (6.7) \\
+StreamingLLM & 7.2 (8.2) & 37.4 (15.4) & 22.1 (17.9) & 42.6 (28.7) \\
+KVzip & 52.8 (22.1) & 70.8 (25.1) & 74.9 (30.3) & 78.5 (36.9) \\
+\midrule
+Gain, valid & \multicolumn{2}{c}{+21.7 (+18.9 to +24.8)} & \multicolumn{2}{c}{+16.2 (+13.6 to +19.0)} \\
+Gain, exact & \multicolumn{2}{c}{+2.4 (+0.9 to +4.1)} & \multicolumn{2}{c}{+4.4 (+2.5 to +6.2)} \\
+\bottomrule
+\end{tabular}
+\end{table}

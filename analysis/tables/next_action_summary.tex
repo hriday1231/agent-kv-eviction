@@ -1,0 +1,19 @@
+\begin{table}[t]
+\caption{Change in the agent's next action when the policy keeps the shared prefix at equal memory per session, in percentage points, averaged over the seven policies in each window. The budget is an eighth or a quarter of the window, which is $b = 1{,}024$ and 2,048 for 8,192-token windows and 512 and 1,024 for the windows cut at 4,096 tokens (4k). Every 95\% interval lies above zero (Appendix~C).}
+\label{tab:next-action}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& & Full & \multicolumn{2}{c}{Valid call} & \multicolumn{2}{c}{Same command} \\
+\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Model & $n$ & cache & 1/8 & 1/4 & 1/8 & 1/4 \\
+\midrule
+Qwen2.5-1.5B & 177 & 78.6 & +19.1 & +12.7 & +4.8 & +6.9 \\
+Qwen2.5-7B & 182 & 74.0 & +21.7 & +16.2 & +2.4 & +4.4 \\
+Llama-3.1-8B & 179 & 79.3 & +18.8 & +10.4 & +2.4 & +4.1 \\
+Qwen2.5-1.5B 4k & 236 & 73.4 & +22.8 & +14.6 & +5.1 & +7.6 \\
+\bottomrule
+\end{tabular}
+\end{table}

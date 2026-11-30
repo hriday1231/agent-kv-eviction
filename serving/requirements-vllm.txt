@@ -1,0 +1,3 @@
+# A separate environment for serving/capacity, because vLLM pins its own torch, which differs from
+# the torch the eviction experiments are pinned to. Every result file records the vLLM version.
+vllm==0.32.0

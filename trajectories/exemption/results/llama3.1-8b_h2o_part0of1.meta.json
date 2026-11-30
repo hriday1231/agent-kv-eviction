@@ -1,0 +1,33 @@
+{
+  "preregistration_sha256": "77d74c661cd0fa15a15d03cf35749e2fe23aebccc25dc27f35f0bc9781286d98",
+  "crosscheck": false,
+  "test": false,
+  "data_file": "train-00000-of-00012.parquet",
+  "data_sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.10.0+cu128",
+  "transformers": "4.57.6",
+  "kvpress": "0.5.5",
+  "policies": [
+    "h2o"
+  ],
+  "budgets": [
+    1024,
+    2048
+  ],
+  "variants": [
+    "published",
+    "published_plus_prefix",
+    "exempt"
+  ],
+  "prefix_exact": 1167,
+  "prefix": 1152,
+  "one_pass": true,
+  "part": "0/1",
+  "windows": 203,
+  "first_action_excluded": [
+    "create reproduce.py"
+  ]
+}

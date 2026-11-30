@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\caption{The agent's next action, every pre-registered comparison. Each cell is the difference in percentage points, averaged over the seven policies in each window, with its 95\% interval from 2,000 bootstrap resamples of windows. Budgets are an eighth and a quarter of the window. First-use windows are those whose full-cache command is a documented command not used earlier in the window.}
+\label{tab:next-action-detail}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+& & & \multicolumn{2}{c}{Valid call} & \multicolumn{2}{c}{Same command} \\
+\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Model & Comparison & $n$ & 1/8 & 1/4 & 1/8 & 1/4 \\
+\midrule
+Qwen2.5-1.5B & vs published$(b)$ & 177 & +19.1 [+15.7, +22.4] & +12.7 [+9.8, +15.3] & +4.8 [+3.1, +6.6] & +6.9 [+4.8, +9.0] \\
+ & \quad first-use windows & 11 & +11.7 [-7.8, +31.2] & +16.9 [+10.4, +23.4] & +9.1 [-5.2, +22.1] & +19.5 [+6.5, +35.1] \\
+ & vs published$(b{+}P)$ & 177 & -5.0 [-8.3, -1.9] & -2.7 [-5.6, +0.0] & -8.3 [-10.6, -6.1] & -4.3 [-6.2, -2.4] \\
+\addlinespace
+Qwen2.5-7B & vs published$(b)$ & 182 & +21.7 [+18.9, +24.8] & +16.2 [+13.6, +19.0] & +2.4 [+0.9, +4.1] & +4.4 [+2.5, +6.2] \\
+ & \quad first-use windows & 15 & +30.5 [+21.9, +39.1] & +20.9 [+14.3, +28.6] & +14.3 [+5.7, +23.8] & +15.2 [+8.6, +21.9] \\
+ & vs published$(b{+}P)$ & 182 & +5.0 [+2.2, +8.0] & +4.8 [+1.9, +7.6] & -4.7 [-7.0, -2.7] & -2.6 [-4.5, -0.6] \\
+\addlinespace
+Llama-3.1-8B & vs published$(b)$ & 179 & +18.8 [+16.0, +21.7] & +10.4 [+7.5, +13.1] & +2.4 [+0.9, +3.9] & +4.1 [+2.2, +6.2] \\
+ & \quad first-use windows & 12 & +17.9 [+4.8, +30.9] & +14.3 [+1.2, +27.4] & +7.1 [-1.2, +17.9] & +10.7 [+2.4, +21.4] \\
+ & vs published$(b{+}P)$ & 179 & -4.5 [-7.4, -1.5] & -2.1 [-4.4, +0.2] & -8.9 [-11.2, -6.5] & -3.8 [-5.9, -1.4] \\
+\addlinespace
+Qwen2.5-1.5B 4k & vs published$(b)$ & 236 & +22.8 [+20.1, +25.7] & +14.6 [+11.9, +17.4] & +5.1 [+3.5, +6.7] & +7.6 [+5.9, +9.4] \\
+ & \quad first-use windows & 56 & +24.5 [+18.6, +29.8] & +17.3 [+10.5, +23.7] & +11.2 [+7.1, +15.6] & +13.5 [+8.7, +18.6] \\
+ & vs published$(b{+}P)$ & 236 & -3.3 [-6.4, -0.1] & -1.6 [-4.2, +1.4] & -14.0 [-16.2, -11.9] & -12.0 [-14.1, -9.9] \\
+\bottomrule
+\end{tabular}
+\end{table*}

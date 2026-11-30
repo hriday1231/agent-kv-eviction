@@ -1,0 +1,24 @@
+\begin{table}[t]
+\caption{Next action of Llama-3.1-8B after eviction, as published and with the shared prefix kept, at equal memory per session. Each cell gives the share of windows in which the reply is a call SWE-agent can run, and in parentheses the share in which the command equals the full-cache command. With the full cache, 79.3\% of replies are valid calls.}
+\label{tab:next-action-llama31-8b}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{$b = 1{,}024$} & \multicolumn{2}{c}{$b = 2{,}048$} \\
+Policy & published & exempt & published & exempt \\
+\midrule
+SnapKV & 57.6 (18.5) & 64.7 (19.6) & 75.0 (27.2) & 81.5 (28.8) \\
+H2O & 36.6 (9.7) & 70.4 (16.7) & 67.7 (26.9) & 79.0 (32.3) \\
+TOVA & 70.7 (15.2) & 79.3 (15.8) & 78.8 (25.5) & 83.7 (29.9) \\
+Knorm & 7.1 (0.5) & 44.0 (1.6) & 47.8 (1.6) & 77.7 (8.2) \\
+KeyDiff & 41.3 (1.6) & 72.8 (3.3) & 75.0 (7.1) & 83.2 (12.0) \\
+StreamingLLM & 37.0 (12.0) & 42.4 (9.2) & 56.0 (26.6) & 59.8 (25.0) \\
+KVzip & 75.0 (20.6) & 82.1 (28.8) & 80.4 (40.2) & 88.6 (46.2) \\
+\midrule
+Gain, valid & \multicolumn{2}{c}{+18.8 (+16.0 to +21.7)} & \multicolumn{2}{c}{+10.4 (+7.5 to +13.1)} \\
+Gain, exact & \multicolumn{2}{c}{+2.4 (+0.9 to +3.9)} & \multicolumn{2}{c}{+4.1 (+2.2 to +6.2)} \\
+\bottomrule
+\end{tabular}
+\end{table}

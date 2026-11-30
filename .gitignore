@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+# Downloaded datasets are fetched by script and never committed.
+data/raw/

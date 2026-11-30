@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\caption{Recall of Qwen2.5-14B after eviction, per policy and budget $b$. Kept is the share of the shared prefix a published policy keeps. Signatures are questions whose answer lies in the tool documentation, own facts those whose answer lies in the session's own history. The last two columns are paired differences in own-fact recall, in points, with 95\% intervals.}
+\label{tab:recall-qwen25-14b}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& & & \multicolumn{2}{c}{Signatures (\%)} & \multicolumn{2}{c}{Own facts (\%)} & \multicolumn{2}{c}{Own facts, $\mathrm{exempt}(b)$ minus} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Policy & $b$ & Kept (\%) & published & exempt & published & exempt & $\mathrm{published}(b)$ & $\mathrm{published}(b{+}P)$ \\
+\midrule
+StreamingLLM & 1,024 & 0.4 & 0.0 & 100.0 & 46.6 & 33.9 & -12.7 [-15.6, -9.8] & -23.9 [-27.2, -20.6] \\
+ & 2,048 & 0.4 & 0.0 & 100.0 & 57.2 & 51.1 & -6.1 [-8.8, -3.6] & -13.5 [-16.9, -10.2] \\
+\addlinespace
+H2O & 1,024 & 3.3 & 9.9 & 100.0 & 60.9 & 62.0 & +1.1 [-0.8, +3.0] & -16.7 [-19.9, -13.5] \\
+ & 2,048 & 10.3 & 54.7 & 100.0 & 76.0 & 80.9 & +5.0 [+2.8, +7.2] & -6.9 [-9.6, -4.3] \\
+\addlinespace
+SnapKV & 1,024 & 7.2 & 6.6 & 100.0 & 54.8 & 57.6 & +2.7 [+0.8, +4.8] & -17.2 [-20.1, -14.2] \\
+ & 2,048 & 18.9 & 26.8 & 100.0 & 73.6 & 76.5 & +2.9 [+0.6, +5.1] & -8.2 [-10.6, -5.9] \\
+\bottomrule
+\end{tabular}
+\end{table*}

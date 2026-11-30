@@ -1,0 +1,38 @@
+{
+  "preregistration_sha256": "77d74c661cd0fa15a15d03cf35749e2fe23aebccc25dc27f35f0bc9781286d98",
+  "crosscheck": false,
+  "test": false,
+  "data_file": "train-00000-of-00012.parquet",
+  "data_sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.10.0+cu128",
+  "transformers": "4.57.6",
+  "kvpress": "0.5.5",
+  "policies": [
+    "snapkv",
+    "h2o",
+    "tova",
+    "knorm",
+    "keydiff",
+    "streaming_llm"
+  ],
+  "budgets": [
+    1024,
+    2048
+  ],
+  "variants": [
+    "published",
+    "published_plus_prefix",
+    "exempt"
+  ],
+  "prefix_exact": 1147,
+  "prefix": 1136,
+  "one_pass": true,
+  "part": "1/2",
+  "windows": 107,
+  "first_action_excluded": [
+    "create reproduce.py"
+  ]
+}

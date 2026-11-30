@@ -1,0 +1,38 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+ "gpu": "NVIDIA L40S",
+ "gpu_memory_gib": 47.4,
+ "vllm": "0.32.0",
+ "gpu_memory_utilization": 0.9,
+ "kv_capacity_tokens": 498608,
+ "prefix": 1136,
+ "window": 8192,
+ "reply": 384,
+ "sessions_per_gpu": {
+  "full_cache": {
+   "shared_prefix": 66,
+   "no_sharing": 58
+  },
+  "b=512": {
+   "exempt(b) or published(b), shared prefix": 555,
+   "published(b+P), no sharing": 245,
+   "published(b), no sharing": 556
+  },
+  "b=1024": {
+   "exempt(b) or published(b), shared prefix": 353,
+   "published(b+P), no sharing": 195,
+   "published(b), no sharing": 354
+  },
+  "b=2048": {
+   "exempt(b) or published(b), shared prefix": 204,
+   "published(b+P), no sharing": 139,
+   "published(b), no sharing": 205
+  },
+  "b=3072": {
+   "exempt(b) or published(b), shared prefix": 143,
+   "published(b+P), no sharing": 108,
+   "published(b), no sharing": 144
+  }
+ }
+}

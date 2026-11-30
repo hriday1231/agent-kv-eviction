@@ -1,0 +1,519 @@
+{
+ "checks": {
+  "full_reply_compared": 0,
+  "full_reply_mismatches": 0
+ },
+ "retention": {
+  "snapkv|published|1024|prefix": {
+   "n": 213,
+   "retention": [
+    0.0657,
+    0.0329,
+    0.0986
+   ]
+  },
+  "snapkv|published_plus_prefix|1024|prefix": {
+   "n": 213,
+   "retention": [
+    0.3239,
+    0.2628,
+    0.3897
+   ]
+  },
+  "snapkv|exempt|1024|prefix": {
+   "n": 213,
+   "retention": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "snapkv|published|1024|private": {
+   "n": 622,
+   "retention": [
+    0.5482,
+    0.5186,
+    0.5787
+   ]
+  },
+  "snapkv|published_plus_prefix|1024|private": {
+   "n": 622,
+   "retention": [
+    0.7476,
+    0.7143,
+    0.7814
+   ]
+  },
+  "snapkv|exempt|1024|private": {
+   "n": 622,
+   "retention": [
+    0.5756,
+    0.5449,
+    0.6079
+   ]
+  },
+  "snapkv|published|2048|prefix": {
+   "n": 213,
+   "retention": [
+    0.2676,
+    0.2066,
+    0.3286
+   ]
+  },
+  "snapkv|published_plus_prefix|2048|prefix": {
+   "n": 213,
+   "retention": [
+    0.6009,
+    0.5305,
+    0.6667
+   ]
+  },
+  "snapkv|exempt|2048|prefix": {
+   "n": 213,
+   "retention": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "snapkv|published|2048|private": {
+   "n": 622,
+   "retention": [
+    0.7363,
+    0.7037,
+    0.7685
+   ]
+  },
+  "snapkv|published_plus_prefix|2048|private": {
+   "n": 622,
+   "retention": [
+    0.8473,
+    0.8197,
+    0.8738
+   ]
+  },
+  "snapkv|exempt|2048|private": {
+   "n": 622,
+   "retention": [
+    0.7653,
+    0.7325,
+    0.796
+   ]
+  },
+  "h2o|published|1024|prefix": {
+   "n": 212,
+   "retention": [
+    0.0991,
+    0.0613,
+    0.1368
+   ]
+  },
+  "h2o|published_plus_prefix|1024|prefix": {
+   "n": 212,
+   "retention": [
+    0.5613,
+    0.4906,
+    0.6274
+   ]
+  },
+  "h2o|exempt|1024|prefix": {
+   "n": 212,
+   "retention": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "h2o|published|1024|private": {
+   "n": 624,
+   "retention": [
+    0.609,
+    0.5803,
+    0.6385
+   ]
+  },
+  "h2o|published_plus_prefix|1024|private": {
+   "n": 624,
+   "retention": [
+    0.7869,
+    0.7583,
+    0.8157
+   ]
+  },
+  "h2o|exempt|1024|private": {
+   "n": 624,
+   "retention": [
+    0.6202,
+    0.5898,
+    0.6516
+   ]
+  },
+  "h2o|published|2048|prefix": {
+   "n": 212,
+   "retention": [
+    0.5472,
+    0.4811,
+    0.6179
+   ]
+  },
+  "h2o|published_plus_prefix|2048|prefix": {
+   "n": 212,
+   "retention": [
+    0.7594,
+    0.6981,
+    0.816
+   ]
+  },
+  "h2o|exempt|2048|prefix": {
+   "n": 212,
+   "retention": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "h2o|published|2048|private": {
+   "n": 624,
+   "retention": [
+    0.7596,
+    0.7311,
+    0.7892
+   ]
+  },
+  "h2o|published_plus_prefix|2048|private": {
+   "n": 624,
+   "retention": [
+    0.8782,
+    0.8538,
+    0.902
+   ]
+  },
+  "h2o|exempt|2048|private": {
+   "n": 624,
+   "retention": [
+    0.8093,
+    0.7815,
+    0.8364
+   ]
+  },
+  "streaming_llm|published|1024|prefix": {
+   "n": 213,
+   "retention": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|published_plus_prefix|1024|prefix": {
+   "n": 213,
+   "retention": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|exempt|1024|prefix": {
+   "n": 213,
+   "retention": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "streaming_llm|published|1024|private": {
+   "n": 622,
+   "retention": [
+    0.4662,
+    0.4329,
+    0.5009
+   ]
+  },
+  "streaming_llm|published_plus_prefix|1024|private": {
+   "n": 622,
+   "retention": [
+    0.5788,
+    0.5493,
+    0.6101
+   ]
+  },
+  "streaming_llm|exempt|1024|private": {
+   "n": 622,
+   "retention": [
+    0.3392,
+    0.2995,
+    0.3802
+   ]
+  },
+  "streaming_llm|published|2048|prefix": {
+   "n": 213,
+   "retention": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|published_plus_prefix|2048|prefix": {
+   "n": 213,
+   "retention": [
+    0.0094,
+    0.0,
+    0.0235
+   ]
+  },
+  "streaming_llm|exempt|2048|prefix": {
+   "n": 213,
+   "retention": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "streaming_llm|published|2048|private": {
+   "n": 622,
+   "retention": [
+    0.5723,
+    0.5417,
+    0.6057
+   ]
+  },
+  "streaming_llm|published_plus_prefix|2048|private": {
+   "n": 622,
+   "retention": [
+    0.6463,
+    0.6144,
+    0.6773
+   ]
+  },
+  "streaming_llm|exempt|2048|private": {
+   "n": 622,
+   "retention": [
+    0.5113,
+    0.4713,
+    0.5513
+   ]
+  }
+ },
+ "paired": {
+  "snapkv|1024|prefix|exempt-published": {
+   "n": 213,
+   "diff": [
+    0.9343,
+    0.9014,
+    0.9671
+   ]
+  },
+  "snapkv|1024|prefix|exempt-published_plus_prefix": {
+   "n": 213,
+   "diff": [
+    0.6761,
+    0.6103,
+    0.7372
+   ]
+  },
+  "snapkv|1024|private|exempt-published": {
+   "n": 622,
+   "diff": [
+    0.0273,
+    0.008,
+    0.0483
+   ]
+  },
+  "snapkv|1024|private|exempt-published_plus_prefix": {
+   "n": 622,
+   "diff": [
+    -0.172,
+    -0.201,
+    -0.1417
+   ]
+  },
+  "snapkv|2048|prefix|exempt-published": {
+   "n": 213,
+   "diff": [
+    0.7324,
+    0.6714,
+    0.7934
+   ]
+  },
+  "snapkv|2048|prefix|exempt-published_plus_prefix": {
+   "n": 213,
+   "diff": [
+    0.3991,
+    0.3333,
+    0.4695
+   ]
+  },
+  "snapkv|2048|private|exempt-published": {
+   "n": 622,
+   "diff": [
+    0.0289,
+    0.0063,
+    0.0509
+   ]
+  },
+  "snapkv|2048|private|exempt-published_plus_prefix": {
+   "n": 622,
+   "diff": [
+    -0.082,
+    -0.1062,
+    -0.0585
+   ]
+  },
+  "h2o|1024|prefix|exempt-published": {
+   "n": 212,
+   "diff": [
+    0.9009,
+    0.8632,
+    0.9387
+   ]
+  },
+  "h2o|1024|prefix|exempt-published_plus_prefix": {
+   "n": 212,
+   "diff": [
+    0.4387,
+    0.3726,
+    0.5094
+   ]
+  },
+  "h2o|1024|private|exempt-published": {
+   "n": 624,
+   "diff": [
+    0.0112,
+    -0.008,
+    0.0304
+   ]
+  },
+  "h2o|1024|private|exempt-published_plus_prefix": {
+   "n": 624,
+   "diff": [
+    -0.1667,
+    -0.1993,
+    -0.1351
+   ]
+  },
+  "h2o|2048|prefix|exempt-published": {
+   "n": 212,
+   "diff": [
+    0.4528,
+    0.3821,
+    0.5189
+   ]
+  },
+  "h2o|2048|prefix|exempt-published_plus_prefix": {
+   "n": 212,
+   "diff": [
+    0.2406,
+    0.184,
+    0.3019
+   ]
+  },
+  "h2o|2048|private|exempt-published": {
+   "n": 624,
+   "diff": [
+    0.0497,
+    0.0277,
+    0.0719
+   ]
+  },
+  "h2o|2048|private|exempt-published_plus_prefix": {
+   "n": 624,
+   "diff": [
+    -0.0689,
+    -0.0964,
+    -0.043
+   ]
+  },
+  "streaming_llm|1024|prefix|exempt-published": {
+   "n": 213,
+   "diff": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "streaming_llm|1024|prefix|exempt-published_plus_prefix": {
+   "n": 213,
+   "diff": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "streaming_llm|1024|private|exempt-published": {
+   "n": 622,
+   "diff": [
+    -0.127,
+    -0.156,
+    -0.0977
+   ]
+  },
+  "streaming_llm|1024|private|exempt-published_plus_prefix": {
+   "n": 622,
+   "diff": [
+    -0.2395,
+    -0.2721,
+    -0.2061
+   ]
+  },
+  "streaming_llm|2048|prefix|exempt-published": {
+   "n": 213,
+   "diff": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "streaming_llm|2048|prefix|exempt-published_plus_prefix": {
+   "n": 213,
+   "diff": [
+    0.9906,
+    0.9765,
+    1.0
+   ]
+  },
+  "streaming_llm|2048|private|exempt-published": {
+   "n": 622,
+   "diff": [
+    -0.0611,
+    -0.0877,
+    -0.0358
+   ]
+  },
+  "streaming_llm|2048|private|exempt-published_plus_prefix": {
+   "n": 622,
+   "diff": [
+    -0.135,
+    -0.1686,
+    -0.1021
+   ]
+  }
+ },
+ "prefix_kept": {
+  "snapkv|published|1024": 0.072,
+  "snapkv|published_plus_prefix|1024": 0.2028,
+  "snapkv|published|2048": 0.1886,
+  "snapkv|published_plus_prefix|2048": 0.3419,
+  "h2o|published|1024": 0.0326,
+  "h2o|published_plus_prefix|1024": 0.1121,
+  "h2o|published|2048": 0.1027,
+  "h2o|published_plus_prefix|2048": 0.2142,
+  "streaming_llm|published|1024": 0.0035,
+  "streaming_llm|published_plus_prefix|1024": 0.0035,
+  "streaming_llm|published|2048": 0.0035,
+  "streaming_llm|published_plus_prefix|2048": 0.0035
+ },
+ "replication": {
+  "eligible_by_type": {
+   "tool_signature": 0,
+   "file_line": 0,
+   "exception": 0,
+   "search_count": 0,
+   "edit_error": 0,
+   "first_action": 0,
+   "status_dir": 0
+  },
+  "included": [],
+  "statistic": 0.0,
+  "p_value": 1.0,
+  "retention_by_type": {}
+ }
+}

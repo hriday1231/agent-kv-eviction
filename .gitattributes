@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.pdf binary
+# Stored byte for byte, because every run's .meta.json holds their SHA-256.
+PREREGISTRATION.md -text

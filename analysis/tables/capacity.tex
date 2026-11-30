@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\caption{Sessions per GPU, from the KV-cache capacity vLLM allocates with prefix caching on (90\% of GPU memory). With the shared prefix stored once, a session that keeps $b$ entries per layer costs the same whether its policy keeps the prefix or not. Without sharing, keeping the prefix costs $b+P$ entries per session. Each session also holds the 384-token reply it generates.}
+\label{tab:capacity-full}
+\centering
+\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Model & GPU & KV tokens & Full cache & \multicolumn{2}{c}{Shared prefix} & \multicolumn{2}{c}{No sharing} \\
+& & & & $b = 1{,}024$ & $b = 2{,}048$ & $b = 1{,}024$ & $b = 2{,}048$ \\
+\midrule
+Qwen2.5-1.5B & A100-SXM4-80GB & 2,517,552 & 338 & 1,787 & 1,034 & 989 & 705 \\
+Qwen2.5-7B & A100-SXM4-80GB & 1,035,680 & 139 & 734 & 425 & 407 & 290 \\
+Qwen2.5-7B & L40S & 498,608 & 66 & 353 & 204 & 195 & 139 \\
+Qwen2.5-14B & A100-SXM4-80GB & 226,288 & 30 & 159 & 92 & 88 & 63 \\
+Llama-3.1-8B & A100-SXM4-80GB & 447,504 & 60 & 317 & 183 & 174 & 124 \\
+\bottomrule
+\end{tabular}
+\end{table*}

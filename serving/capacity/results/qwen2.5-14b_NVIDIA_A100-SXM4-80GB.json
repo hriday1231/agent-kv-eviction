@@ -1,0 +1,38 @@
+{
+ "model": "Qwen/Qwen2.5-14B-Instruct",
+ "model_revision": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "gpu_memory_gib": 79.3,
+ "vllm": "0.32.0",
+ "gpu_memory_utilization": 0.9,
+ "kv_capacity_tokens": 226288,
+ "prefix": 1136,
+ "window": 8192,
+ "reply": 384,
+ "sessions_per_gpu": {
+  "full_cache": {
+   "shared_prefix": 30,
+   "no_sharing": 26
+  },
+  "b=512": {
+   "exempt(b) or published(b), shared prefix": 251,
+   "published(b+P), no sharing": 111,
+   "published(b), no sharing": 252
+  },
+  "b=1024": {
+   "exempt(b) or published(b), shared prefix": 159,
+   "published(b+P), no sharing": 88,
+   "published(b), no sharing": 160
+  },
+  "b=2048": {
+   "exempt(b) or published(b), shared prefix": 92,
+   "published(b+P), no sharing": 63,
+   "published(b), no sharing": 93
+  },
+  "b=3072": {
+   "exempt(b) or published(b), shared prefix": 65,
+   "published(b+P), no sharing": 49,
+   "published(b), no sharing": 65
+  }
+ }
+}

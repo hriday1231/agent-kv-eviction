@@ -1,0 +1,18 @@
+{
+  "files": [
+    {
+      "dataset": "nebius/SWE-agent-trajectories",
+      "revision": "68195a1450865274106246d0d0296a1d6807b88e",
+      "file": "data/train-00000-of-00012.parquet",
+      "sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+      "bytes": 89182938
+    },
+    {
+      "dataset": "nebius/SWE-agent-trajectories",
+      "revision": "68195a1450865274106246d0d0296a1d6807b88e",
+      "file": "data/train-00001-of-00012.parquet",
+      "sha256": "fca106cce0f09891c2fadc032fb304da9ae5a7c31d2a39eb7ec70a7bdd4a9882",
+      "bytes": 94796688
+    }
+  ]
+}

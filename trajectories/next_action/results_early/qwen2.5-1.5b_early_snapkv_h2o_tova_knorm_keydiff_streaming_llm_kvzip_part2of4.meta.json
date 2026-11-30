@@ -1,0 +1,38 @@
+{
+  "preregistration_sha256": "b0dea2c6269d8c62ef09c80455ac7d90cfe6d42d1275784c4a532ef50ec3f3c3",
+  "pilot": false,
+  "smoke": false,
+  "data_file": "train-00000-of-00012.parquet",
+  "data_sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "gpu": "NVIDIA A40",
+  "torch": "2.10.0+cu128",
+  "transformers": "4.57.6",
+  "kvpress": "0.5.5",
+  "policies": [
+    "snapkv",
+    "h2o",
+    "tova",
+    "knorm",
+    "keydiff",
+    "streaming_llm",
+    "kvzip"
+  ],
+  "budgets": [
+    512,
+    1024
+  ],
+  "variants": [
+    "published",
+    "published_plus_prefix",
+    "exempt"
+  ],
+  "window": 4096,
+  "min_window": 3072,
+  "prefix_exact": 1147,
+  "prefix": 1136,
+  "max_new": 384,
+  "part": "2/4",
+  "windows": 66
+}

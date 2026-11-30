@@ -1,0 +1,452 @@
+{
+ "windows": 30,
+ "full": {
+  "sdpa": {
+   "windows": 30,
+   "issues_a_command": 0.9333,
+   "valid": 0.8,
+   "same_name_as_recorded": 0.5714,
+   "same_command_as_recorded": 0.2143,
+   "first_use": 4
+  }
+ },
+ "conditions": {
+  "snapkv|exempt|1024": {
+   "windows": 28,
+   "hit_cap": 0.1071,
+   "exact": [
+    0.0714,
+    0.0,
+    0.1786
+   ],
+   "name": [
+    0.3929,
+    0.2143,
+    0.5714
+   ],
+   "valid": [
+    0.8571,
+    0.7143,
+    0.9643
+   ],
+   "exact_first_use": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "snapkv|exempt|2048": {
+   "windows": 28,
+   "hit_cap": 0.1071,
+   "exact": [
+    0.25,
+    0.1071,
+    0.4286
+   ],
+   "name": [
+    0.5357,
+    0.3571,
+    0.7143
+   ],
+   "valid": [
+    0.75,
+    0.6071,
+    0.8929
+   ],
+   "exact_first_use": [
+    0.25,
+    0.0,
+    0.75
+   ]
+  },
+  "snapkv|published|1024": {
+   "windows": 28,
+   "hit_cap": 0.1429,
+   "exact": [
+    0.1071,
+    0.0,
+    0.25
+   ],
+   "name": [
+    0.3214,
+    0.1429,
+    0.5
+   ],
+   "valid": [
+    0.6786,
+    0.5,
+    0.8571
+   ],
+   "exact_first_use": [
+    0.25,
+    0.0,
+    0.75
+   ]
+  },
+  "snapkv|published|2048": {
+   "windows": 28,
+   "hit_cap": 0.1429,
+   "exact": [
+    0.2143,
+    0.0714,
+    0.3929
+   ],
+   "name": [
+    0.5714,
+    0.3929,
+    0.75
+   ],
+   "valid": [
+    0.6071,
+    0.4286,
+    0.7857
+   ],
+   "exact_first_use": [
+    0.25,
+    0.0,
+    0.75
+   ]
+  },
+  "snapkv|published_plus_prefix|1024": {
+   "windows": 28,
+   "hit_cap": 0.1071,
+   "exact": [
+    0.2143,
+    0.0714,
+    0.3929
+   ],
+   "name": [
+    0.5357,
+    0.3571,
+    0.7143
+   ],
+   "valid": [
+    0.6429,
+    0.4643,
+    0.8214
+   ],
+   "exact_first_use": [
+    0.25,
+    0.0,
+    0.75
+   ]
+  },
+  "snapkv|published_plus_prefix|2048": {
+   "windows": 28,
+   "hit_cap": 0.1429,
+   "exact": [
+    0.3571,
+    0.1786,
+    0.5357
+   ],
+   "name": [
+    0.5714,
+    0.3929,
+    0.75
+   ],
+   "valid": [
+    0.6786,
+    0.5,
+    0.8223
+   ],
+   "exact_first_use": [
+    0.5,
+    0.0,
+    1.0
+   ]
+  },
+  "streaming_llm|exempt|1024": {
+   "windows": 28,
+   "hit_cap": 0.0714,
+   "exact": [
+    0.1429,
+    0.0357,
+    0.2857
+   ],
+   "name": [
+    0.2857,
+    0.1429,
+    0.4643
+   ],
+   "valid": [
+    0.5714,
+    0.3929,
+    0.75
+   ],
+   "exact_first_use": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|exempt|2048": {
+   "windows": 28,
+   "hit_cap": 0.1071,
+   "exact": [
+    0.1786,
+    0.0357,
+    0.3214
+   ],
+   "name": [
+    0.4643,
+    0.2857,
+    0.6429
+   ],
+   "valid": [
+    0.75,
+    0.5714,
+    0.8929
+   ],
+   "exact_first_use": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|published|1024": {
+   "windows": 28,
+   "hit_cap": 0.1071,
+   "exact": [
+    0.1071,
+    0.0,
+    0.2143
+   ],
+   "name": [
+    0.25,
+    0.1071,
+    0.4286
+   ],
+   "valid": [
+    0.25,
+    0.1071,
+    0.4286
+   ],
+   "exact_first_use": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|published|2048": {
+   "windows": 28,
+   "hit_cap": 0.1429,
+   "exact": [
+    0.25,
+    0.1071,
+    0.4286
+   ],
+   "name": [
+    0.4286,
+    0.25,
+    0.6071
+   ],
+   "valid": [
+    0.6429,
+    0.4643,
+    0.7866
+   ],
+   "exact_first_use": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|published_plus_prefix|1024": {
+   "windows": 28,
+   "hit_cap": 0.1071,
+   "exact": [
+    0.1786,
+    0.0357,
+    0.3214
+   ],
+   "name": [
+    0.4286,
+    0.25,
+    0.6071
+   ],
+   "valid": [
+    0.7143,
+    0.5357,
+    0.8571
+   ],
+   "exact_first_use": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "streaming_llm|published_plus_prefix|2048": {
+   "windows": 28,
+   "hit_cap": 0.2143,
+   "exact": [
+    0.3571,
+    0.1786,
+    0.5357
+   ],
+   "name": [
+    0.5714,
+    0.3929,
+    0.75
+   ],
+   "valid": [
+    0.6786,
+    0.5,
+    0.8571
+   ],
+   "exact_first_use": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "paired": {
+  "snapkv|1024|exempt-published|exact": [
+   -0.0357,
+   -0.1786,
+   0.0714
+  ],
+  "snapkv|1024|exempt-published|name": [
+   0.0714,
+   -0.0714,
+   0.2143
+  ],
+  "snapkv|1024|exempt-published|valid": [
+   0.1786,
+   0.0,
+   0.3571
+  ],
+  "snapkv|1024|exempt-published_plus_prefix|exact": [
+   -0.1429,
+   -0.3214,
+   0.0
+  ],
+  "snapkv|1024|exempt-published_plus_prefix|name": [
+   -0.1429,
+   -0.3571,
+   0.0714
+  ],
+  "snapkv|1024|exempt-published_plus_prefix|valid": [
+   0.2143,
+   -0.0357,
+   0.4643
+  ],
+  "snapkv|2048|exempt-published|exact": [
+   0.0357,
+   0.0,
+   0.1071
+  ],
+  "snapkv|2048|exempt-published|name": [
+   -0.0357,
+   -0.2143,
+   0.1071
+  ],
+  "snapkv|2048|exempt-published|valid": [
+   0.1429,
+   -0.0357,
+   0.3214
+  ],
+  "snapkv|2048|exempt-published_plus_prefix|exact": [
+   -0.1071,
+   -0.25,
+   0.0357
+  ],
+  "snapkv|2048|exempt-published_plus_prefix|name": [
+   -0.0357,
+   -0.25,
+   0.1786
+  ],
+  "snapkv|2048|exempt-published_plus_prefix|valid": [
+   0.0714,
+   -0.1071,
+   0.25
+  ],
+  "streaming_llm|1024|exempt-published|exact": [
+   0.0357,
+   -0.1071,
+   0.1786
+  ],
+  "streaming_llm|1024|exempt-published|name": [
+   0.0357,
+   -0.1429,
+   0.2143
+  ],
+  "streaming_llm|1024|exempt-published|valid": [
+   0.3214,
+   0.1071,
+   0.5357
+  ],
+  "streaming_llm|1024|exempt-published_plus_prefix|exact": [
+   -0.0357,
+   -0.2143,
+   0.1429
+  ],
+  "streaming_llm|1024|exempt-published_plus_prefix|name": [
+   -0.1429,
+   -0.3214,
+   0.0
+  ],
+  "streaming_llm|1024|exempt-published_plus_prefix|valid": [
+   -0.1429,
+   -0.3223,
+   0.0357
+  ],
+  "streaming_llm|2048|exempt-published|exact": [
+   -0.0714,
+   -0.25,
+   0.1071
+  ],
+  "streaming_llm|2048|exempt-published|name": [
+   0.0357,
+   -0.1071,
+   0.1786
+  ],
+  "streaming_llm|2048|exempt-published|valid": [
+   0.1071,
+   -0.0714,
+   0.2857
+  ],
+  "streaming_llm|2048|exempt-published_plus_prefix|exact": [
+   -0.1786,
+   -0.3571,
+   0.0
+  ],
+  "streaming_llm|2048|exempt-published_plus_prefix|name": [
+   -0.1071,
+   -0.25,
+   0.0357
+  ],
+  "streaming_llm|2048|exempt-published_plus_prefix|valid": [
+   0.0714,
+   -0.108,
+   0.25
+  ]
+ },
+ "primary": {
+  "1024": {
+   "policies": [
+    "snapkv",
+    "streaming_llm"
+   ],
+   "windows": 28,
+   "valid_diff": [
+    0.25,
+    0.125,
+    0.3929
+   ]
+  },
+  "2048": {
+   "policies": [
+    "snapkv",
+    "streaming_llm"
+   ],
+   "windows": 28,
+   "valid_diff": [
+    0.125,
+    0.0,
+    0.25
+   ]
+  }
+ },
+ "primary_supported": false
+}

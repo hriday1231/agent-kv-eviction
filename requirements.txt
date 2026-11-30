@@ -1,0 +1,18 @@
+# Direct dependencies, pinned to the versions every recorded result was produced with.
+# requirements-lock.txt holds the full resolved environment, including CUDA libraries.
+# Python 3.12. torch 2.10.0 from PyPI ships CUDA 12.8 builds on Linux.
+torch==2.10.0
+transformers==4.57.6
+tokenizers==0.22.2
+safetensors==0.5.3
+huggingface-hub==0.34.4
+numpy==2.1.2
+scipy==1.15.3
+pandas==2.3.0
+pyarrow==20.0.0
+matplotlib==3.10.3
+# Eviction policies as published (kvpress requires transformers >=4.56,<5.3).
+kvpress==0.5.5
+accelerate==1.15.0
+# Pinned so kvpress keeps pyarrow at 20.0.0.
+datasets==3.6.0

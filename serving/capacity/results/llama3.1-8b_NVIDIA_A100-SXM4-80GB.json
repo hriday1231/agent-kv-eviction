@@ -1,0 +1,38 @@
+{
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "model_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "gpu_memory_gib": 79.3,
+ "vllm": "0.32.0",
+ "gpu_memory_utilization": 0.9,
+ "kv_capacity_tokens": 447504,
+ "prefix": 1152,
+ "window": 8192,
+ "reply": 384,
+ "sessions_per_gpu": {
+  "full_cache": {
+   "shared_prefix": 60,
+   "no_sharing": 52
+  },
+  "b=512": {
+   "exempt(b) or published(b), shared prefix": 498,
+   "published(b+P), no sharing": 218,
+   "published(b), no sharing": 499
+  },
+  "b=1024": {
+   "exempt(b) or published(b), shared prefix": 317,
+   "published(b+P), no sharing": 174,
+   "published(b), no sharing": 317
+  },
+  "b=2048": {
+   "exempt(b) or published(b), shared prefix": 183,
+   "published(b+P), no sharing": 124,
+   "published(b), no sharing": 184
+  },
+  "b=3072": {
+   "exempt(b) or published(b), shared prefix": 129,
+   "published(b+P), no sharing": 97,
+   "published(b), no sharing": 129
+  }
+ }
+}

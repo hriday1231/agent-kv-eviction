@@ -1,0 +1,21 @@
+\begin{table}[t]
+\caption{Share of the budget that each published policy spends on copies of the shared prefix, in percent: the share of the prefix it keeps times $P/b$.}
+\label{tab:copies}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{1.5B} & \multicolumn{2}{c}{7B} & \multicolumn{2}{c}{14B} & \multicolumn{2}{c}{Llama} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Policy & 1/8 & 1/4 & 1/8 & 1/4 & 1/8 & 1/4 & 1/8 & 1/4 \\
+\midrule
+StreamingLLM & 0.4 & 0.2 & 0.4 & 0.2 & 0.4 & 0.2 & 0.4 & 0.2 \\
+H2O & 1.7 & 3.2 & 2.3 & 4.0 & 3.6 & 5.7 & 2.7 & 4.4 \\
+SnapKV & 7.5 & 10.2 & 7.6 & 10.2 & 8.0 & 10.5 & 4.4 & 6.5 \\
+TOVA & 13.8 & 14.8 & 15.1 & 16.0 &  &  & 10.1 & 11.2 \\
+Knorm & 35.3 & 28.3 & 35.6 & 28.7 &  &  & 36.5 & 29.5 \\
+KeyDiff & 43.0 & 34.8 & 42.4 & 34.3 &  &  & 39.7 & 32.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
