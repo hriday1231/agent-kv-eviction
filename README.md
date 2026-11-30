@@ -1,9 +1,9 @@
 # KV-cache eviction for LLM agents, with the shared prefix counted once
 
-Code and results for the paper "KV-Cache Eviction for LLM Agents with the Shared Prefix Counted
-Once" by Hriday Ampavatina and Magdalini Eirinaki. Every session of an LLM agent starts with the
-same system prompt and tool documentation, and a serving engine with prefix caching stores that
-shared prefix once for all sessions. We measure seven published KV-cache eviction policies on
+Code and results for the paper "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect
+on the Shared System Prompt" by Hriday Ampavatina and Magdalini Eirinaki. Every session of an LLM
+agent starts with the same system prompt and tool documentation, and a serving engine with prefix
+caching stores that shared prefix once for all sessions. We measure seven published KV-cache eviction policies on
 recorded SWE-agent sessions with memory counted per session, and we compare each policy as
 published with the same policy changed to keep the shared prefix.
 
