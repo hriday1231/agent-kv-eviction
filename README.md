@@ -7,6 +7,8 @@ caching stores that shared prefix once for all sessions. We measure seven publis
 recorded SWE-agent sessions with memory counted per session, and we compare each policy as
 published with the same policy changed to keep the shared prefix.
 
+The paper is on arXiv as [arXiv:2612.00909](https://arxiv.org/abs/2612.00909).
+
 ## Check the results (no GPU)
 
 Every result in the paper is stored in this repository. These commands rebuild every table and
@@ -86,3 +88,17 @@ different GPUs can give slightly different numbers for the same input.
 The code is under the MIT License in `LICENSE`. The stored results, tables and figures are under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The trajectories keep their own license
 (CC-BY-4.0), listed in `data/README.md`, and the results include text from them.
+
+## Citation
+
+```bibtex
+@misc{ampavatina2026evaluating,
+  title         = {Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt},
+  author        = {Ampavatina, Hriday and Eirinaki, Magdalini},
+  year          = {2026},
+  eprint        = {2612.00909},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.00909}
+}
+```
